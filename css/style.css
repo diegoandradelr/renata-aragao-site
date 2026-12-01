@@ -146,6 +146,7 @@ button {
   transform: translateY(0);
 }
 
+/* ---------- Header ---------- */
 .header {
   position: sticky;
   top: 0;
@@ -171,6 +172,7 @@ button {
   width: auto;
 }
 
+/* ---------- Nav Toggle ---------- */
 .nav-toggle {
   display: flex;
   flex-direction: column;
@@ -192,6 +194,7 @@ button {
   background: var(--color-olive-dark);
 }
 
+/* ---------- Nav ---------- */
 .nav {
   display: none;
 }
