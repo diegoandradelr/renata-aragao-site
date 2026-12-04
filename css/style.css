@@ -146,6 +146,44 @@ button {
   transform: translateY(0);
 }
 
+/* ---------- Button ---------- */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: var(--touch-target);
+  padding: 12px 24px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background var(--transition),
+    color var(--transition),
+    transform var(--transition);
+}
+
+.button--primary {
+  background: var(--color-olive);
+  color: var(--color-white);
+}
+
+.button--primary:hover {
+  background: var(--color-olive-dark);
+}
+
+.button--outline {
+  border-color: var(--color-olive);
+  color: var(--color-olive);
+}
+
+.button--outline:hover {
+  background: var(--color-olive);
+  color: var(--color-white);
+}
+
 /* ---------- Header ---------- */
 .header {
   position: sticky;
@@ -196,5 +234,43 @@ button {
 
 /* ---------- Nav ---------- */
 .nav {
-  display: none;
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px var(--gutter) 24px;
+  background: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
+
+  /* fechado */
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition:
+    opacity var(--transition),
+    transform var(--transition),
+    visibility var(--transition);
+}
+
+.nav--open {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.nav__link {
+  display: flex;
+  align-items: center;
+  min-height: var(--touch-target);
+  padding-inline: 8px;
+  font-weight: 500;
+  text-decoration: none;
+  color: var(--color-text);
+}
+
+.nav .button {
+  margin-top: 8px;
 }
