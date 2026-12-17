@@ -18,3 +18,12 @@ nav.addEventListener("click", (event) => {
     setMenu(false);
   }
 });
+
+document.addEventListener("keydown", (event) => {
+  const isOpen = nav.classList.contains("nav--open");
+
+  if (event.key === "Escape" && isOpen) {
+    setMenu(false);
+    navToggle.focus();
+  }
+});
