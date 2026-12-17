@@ -6,3 +6,13 @@ navToggle.addEventListener("click", () => {
   navToggle.setAttribute("aria-expanded", isOpen);
   navToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
 });
+
+nav.addEventListener("click", (event) => {
+  const link = event.target.closest("a");
+
+  if (link) {
+    nav.classList.remove("nav--open");
+    navToggle.setAttribute("aria-expanded", false);
+    navToggle.setAttribute("aria-label", "Abrir menu");
+  }
+});
