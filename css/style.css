@@ -281,6 +281,7 @@ button {
 }
 
 .hero__inner {
+  max-width: 760px;
   text-align: center;
 }
 
@@ -295,6 +296,7 @@ button {
 .hero__title {
   font-size: 2rem;
   font-weight: 600;
+  text-wrap: balance;
 }
 
 .hero__description {
@@ -344,5 +346,11 @@ button {
   }
   .header__logo-img {
     height: 64px;
+  }
+  .hero {
+    padding-block: 96px 112px;
+  }
+  .hero__title {
+    font-size: 3rem;
   }
 }
