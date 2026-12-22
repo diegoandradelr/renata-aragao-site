@@ -146,6 +146,10 @@ button {
   transform: translateY(0);
 }
 
+/* =========================================
+   4. COMPONENTES
+========================================= */
+
 /* ---------- Button ---------- */
 .button {
   display: inline-flex;
@@ -210,6 +214,12 @@ button {
   width: auto;
 }
 
+@media (min-width: 1024px) {
+  .header__logo-img {
+    height: 64px;
+  }
+}
+
 /* ---------- Nav Toggle ---------- */
 .nav-toggle {
   display: flex;
@@ -230,6 +240,12 @@ button {
   width: 24px;
   height: 2px;
   background: var(--color-olive-dark);
+}
+
+@media (min-width: 1024px) {
+  .nav-toggle {
+    display: none;
+  }
 }
 
 /* ---------- Nav ---------- */
@@ -273,6 +289,27 @@ button {
 
 .nav .button {
   margin-top: 8px;
+}
+
+@media (min-width: 1024px) {
+  .nav {
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 18px;
+    padding: 0;
+    border-bottom: none;
+    background: none;
+    visibility: visible;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav .button {
+    min-height: auto;
+    margin-top: 0;
+    padding: 8px 16px;
+  }
 }
 
 /* ---------- Hero ---------- */
@@ -324,32 +361,10 @@ button {
 }
 
 @media (min-width: 1024px) {
-  .nav-toggle {
-    display: none;
-  }
-  .nav {
-    visibility: visible;
-    opacity: 1;
-    transform: translateY(0);
-    position: static;
-    flex-direction: row;
-    background: none;
-    border-bottom: none;
-    gap: 18px;
-    align-items: center;
-    padding: 0;
-  }
-  .nav .button {
-    margin-top: 0;
-    min-height: auto;
-    padding: 8px 16px;
-  }
-  .header__logo-img {
-    height: 64px;
-  }
   .hero {
     padding-block: 96px 112px;
   }
+
   .hero__title {
     font-size: 3rem;
   }
