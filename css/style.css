@@ -188,6 +188,15 @@ button {
   color: var(--color-white);
 }
 
+/* ---------- Eyebrow ---------- */
+.eyebrow {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-sage-text);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+}
+
 /* ---------- Header ---------- */
 .header {
   position: sticky;
@@ -320,14 +329,6 @@ button {
 .hero__inner {
   max-width: 760px;
   text-align: center;
-}
-
-.hero__eyebrow {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--color-sage-text);
-  text-transform: uppercase;
-  letter-spacing: 0.12em;
 }
 
 .hero__title {
